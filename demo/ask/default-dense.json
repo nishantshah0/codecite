@@ -1,0 +1,141 @@
+{
+  "question": "Does a bedroom window need to open from the inside?",
+  "use_rerank": false,
+  "answer": "The fixture corpus is small; based on what it holds, a guard is required wherever a surface has a drop of more than 600 mm. Ask about guards, stairs, smoke alarms or ceilings to exercise richer citations.",
+  "citations": [
+    {
+      "text": "a drop of more than 600 mm",
+      "start": 96,
+      "end": 122,
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "id": "B-9.7.1.2.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.7.1.2.",
+      "title": "Egress Windows",
+      "page": 801,
+      "label": "Division B, Article 9.7.1.2. (Egress Windows), PDF p. 801",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.7.1.2 (Egress Windows)",
+      "text": "1) Bedrooms without a door to the exterior require a window openable from the inside without tools.",
+      "score": 0.8180147409439087,
+      "dense_rank": 0,
+      "dense_score": 0.8180147409439087
+    },
+    {
+      "id": "B-9.10.19.3.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.10.19.3.",
+      "title": "Location of Smoke Alarms",
+      "page": 921,
+      "label": "Division B, Article 9.10.19.3. (Location of Smoke Alarms), PDF p. 921",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.10.19.3 (Location of Smoke Alarms)",
+      "text": "1) A smoke alarm is required inside every sleeping room and in the space outside grouped sleeping rooms.\n2) At least one smoke alarm is required on every storey, including basements.",
+      "score": 0.505562424659729,
+      "dense_rank": 1,
+      "dense_score": 0.505562424659729
+    },
+    {
+      "id": "B-9.10.19.1.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.10.19.1.",
+      "title": "Required Smoke Alarms",
+      "page": 920,
+      "label": "Division B, Article 9.10.19.1. (Required Smoke Alarms), PDF p. 920",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.10.19.1 (Required Smoke Alarms)",
+      "text": "1) Smoke alarms conforming to the referenced standard must be installed in every dwelling unit.",
+      "score": 0.505562424659729,
+      "dense_rank": 2,
+      "dense_score": 0.505562424659729
+    },
+    {
+      "id": "B-9.8.8.1.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.8.8.1.",
+      "title": "Required Guards",
+      "page": 843,
+      "label": "Division B, Article 9.8.8.1. (Required Guards), PDF p. 843",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.8.8.1 (Required Guards)",
+      "text": "1) A guard is required wherever a walking surface has a drop of more than 600 mm to the adjacent level.",
+      "score": 0.4135575294494629,
+      "dense_rank": 3,
+      "dense_score": 0.4135575294494629
+    },
+    {
+      "id": "B-9.5.3.1.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.5.3.1.",
+      "title": "Ceiling Heights of Rooms or Spaces",
+      "page": 771,
+      "label": "Division B, Article 9.5.3.1. (Ceiling Heights of Rooms or Spaces), PDF p. 771",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.5.3.1 (Ceiling Heights of Rooms or Spaces)",
+      "text": "1) Habitable rooms must meet the ceiling heights set out in the table for their occupancy.\n2) In basements, a reduced clear height is permitted under beams and ducts.",
+      "score": 0.4135575294494629,
+      "dense_rank": 4,
+      "dense_score": 0.4135575294494629
+    },
+    {
+      "id": "B-9.8.8.5.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.8.8.5.",
+      "title": "Openings in Guards",
+      "page": 845,
+      "label": "Division B, Article 9.8.8.5. (Openings in Guards), PDF p. 845",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.8.8.5 (Openings in Guards)",
+      "text": "1) Openings through a guard must be small enough to prevent the passage of a 100 mm sphere.",
+      "score": 0.01564611867070198,
+      "dense_rank": 5,
+      "dense_score": 0.01564611867070198
+    },
+    {
+      "id": "B-9.8.4.1.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.8.4.1.",
+      "title": "Stair Height and Depth",
+      "page": 833,
+      "label": "Division B, Article 9.8.4.1. (Stair Height and Depth), PDF p. 833",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.8.4.1 (Stair Height and Depth)",
+      "text": "1) Steps must keep rise and run within the permitted range so the stair is walkable.",
+      "score": 0.01564611867070198,
+      "dense_rank": 6,
+      "dense_score": 0.01564611867070198
+    },
+    {
+      "id": "B-9.8.8.3.",
+      "kind": "article",
+      "division": "B",
+      "clause_id": "9.8.8.3.",
+      "title": "Height of Guards",
+      "page": 844,
+      "label": "Division B, Article 9.8.8.3. (Height of Guards), PDF p. 844",
+      "context": "National Building Code of Canada 2020 [dev fixture], Division B, Part 9 (Housing and Small Buildings), Article 9.8.8.3 (Height of Guards)",
+      "text": "1) Guards around landings and decks are required to reach a specified minimum height.\n2) Within dwelling units, guards must be no lower than 900 mm.\n3) Where the walking surface sits more than 1 800 mm above ground, taller guards are required.",
+      "score": 0.01112484559416771,
+      "dense_rank": 7,
+      "dense_score": 0.01112484559416771
+    }
+  ],
+  "timings_ms": {
+    "embed": 51.0,
+    "search": 7.0,
+    "generate": 900.8
+  },
+  "corpus_size": 10,
+  "retrieved": 10,
+  "models": {
+    "embed": "embed-v4.0",
+    "rerank": "rerank-v3.5",
+    "chat": "command-a-03-2025"
+  }
+}
